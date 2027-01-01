@@ -1,4 +1,4 @@
-export const GENERATED_AT = "2026-12-01T20:07:00.808Z";
+export const GENERATED_AT = "2027-01-01T10:28:05.972Z";
 export const DATASET_ID = "cao_20190522_0002" as const;
 export const CKAN_ENDPOINT = "https://data.e-gov.go.jp/data/api/action/package_show?id=cao_20190522_0002" as const;
 export const DEFAULT_REMOTE_BASE_URL = "https://raw.githubusercontent.com/liha-labs/holiday/main";
